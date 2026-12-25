@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# 本地构建与依赖
+local.properties
+.tools/
+.reference/
+
+# 构建产物（发布用 spmod 走 Releases，不入库）
+*.spmod
+*.log
+
+# 系统
+.DS_Store
+Thumbs.db
