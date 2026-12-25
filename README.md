@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/banner.png" alt="SALT PV — 让每首歌都有自己的画面" width="100%">
+##<img src="docs/images/banner.png" alt="SALT PV — 让每首歌都有自己的画面" width="100%">
 
 # SALT PV
 
