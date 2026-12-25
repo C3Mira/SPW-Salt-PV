@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="banner.png" alt="SALT PV — 让每首歌都有自己的画面" width="100%">
 
-# SALT PV
+
+# Salt PV
 
 **在 Salt Player 的歌曲详情页播放 PV**
 
